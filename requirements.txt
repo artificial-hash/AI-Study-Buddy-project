@@ -1,0 +1,6 @@
+streamlit
+openai
+huggingface_hub
+pypdf
+reportlab
+python-dotenv
